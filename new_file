@@ -1,2 +1,3 @@
 if a file is just created and never screenshotted (i.e. never commited that means git doesnt know abt it and hence changes made in that file are not tracked)
 if a file is committed and tracked, git tells us to commit it if we modify it !
+the commits that we make in our local machine ahead of the version that we cloned
